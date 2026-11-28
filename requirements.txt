@@ -1,0 +1,4 @@
+bm25s
+numpy
+networkx
+requests

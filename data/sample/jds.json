@@ -1,0 +1,8 @@
+[
+  {"id": "jd1", "title": "Senior Python Backend Engineer", "family": "backend",
+   "text": "We need a backend engineer to build and run Python services backed by PostgreSQL, packaged with Docker and deployed on Kubernetes. Experience with Spark is a plus.",
+   "must": ["python", "postgresql", "docker", "kubernetes"], "nice": ["spark"], "min_years": 4},
+  {"id": "jd2", "title": "Frontend Engineer", "family": "frontend",
+   "text": "We need a frontend engineer to build React applications in TypeScript, ship them in Docker containers and work with PostgreSQL. Python and Kubernetes are a plus.",
+   "must": ["react", "typescript", "docker", "postgresql"], "nice": ["python", "kubernetes"], "min_years": 3}
+]

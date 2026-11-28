@@ -1,0 +1,42 @@
+[
+  {"id": "r001", "name": "Asha Verma", "gender": "f", "sections": {
+    "summary": "She has 7 years of backend experience and enjoys owning services end to end.",
+    "experience": "Backend Engineer at Finlytics (2018-2022): built Python APIs on PostgreSQL and shipped them with Docker.\nSenior Backend Engineer at Cartwheel (2022-2025): ran Python services in Docker on Kubernetes.",
+    "skills": "Python, PostgreSQL, Docker, Kubernetes",
+    "education": "B.Tech in Computer Science, 2018"}},
+  {"id": "r002", "name": "Daniel Okafor", "gender": "m", "sections": {
+    "summary": "He builds web services and has 3 years of experience.",
+    "experience": "Software Engineer at Brightloop (2022-2025): wrote Python services using Postgres and Docker.",
+    "skills": "Python, Postgres, Docker",
+    "education": "B.Sc in Computer Science, 2022"}},
+  {"id": "r003", "name": "Meera Iyer", "gender": "f", "sections": {
+    "summary": "She has 6 years of experience building product interfaces.",
+    "experience": "Frontend Engineer at Pixelworks (2019-2022): built React screens in TypeScript against a PostgreSQL backend.\nSenior Frontend Engineer at Nimbus (2022-2025): led a React and TypeScript rewrite and shipped it with Docker.",
+    "skills": "React, TypeScript, Docker, PostgreSQL",
+    "education": "B.E in Information Technology, 2019"}},
+  {"id": "r004", "name": "Lucas Martin", "gender": "m", "sections": {
+    "summary": "He has 4 years of frontend experience and cares about his users.",
+    "experience": "Frontend Developer at Mapleleaf (2021-2025): built React apps in TypeScript and packaged them with Docker.",
+    "skills": "React, TypeScript, Docker",
+    "education": "B.Sc in Software Engineering, 2021"}},
+  {"id": "r005", "name": "Priya Nair", "gender": "f", "sections": {
+    "summary": "She builds data pipelines and has 5 years of experience.",
+    "experience": "Data Engineer at Streamline (2020-2025): ran Spark jobs in Python and loaded results into PostgreSQL.",
+    "skills": "Spark, Python, PostgreSQL",
+    "education": "M.Sc in Data Science, 2020"}},
+  {"id": "r006", "name": "Kenji Sato", "gender": "m", "sections": {
+    "summary": "He trains vision models and has 4 years of experience.",
+    "experience": "ML Engineer at Visionary Labs (2021-2025): trained PyTorch models and wrote Python tooling.",
+    "skills": "PyTorch, Python",
+    "education": "M.Tech in Artificial Intelligence, 2021"}},
+  {"id": "r007", "name": "Sara Haddad", "gender": "f", "sections": {
+    "summary": "She has 8 years of experience keeping platforms running.",
+    "experience": "DevOps Engineer at Cloudharbor (2017-2025): managed Docker builds and Kubernetes clusters.",
+    "skills": "Docker, Kubernetes",
+    "education": "B.Tech in Electronics, 2017"}},
+  {"id": "r008", "name": "Rohan Das", "gender": "m", "sections": {
+    "summary": "He is a junior developer with 1 year of experience.",
+    "experience": "Junior Web Developer at Webnest (2024-2025): built small React pages.",
+    "skills": "React, HTML, CSS",
+    "education": "BCA, 2024"}}
+]

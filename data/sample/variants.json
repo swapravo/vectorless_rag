@@ -1,0 +1,26 @@
+[
+  {"variant_id": "r008__stuffed_jd1", "kind": "stuffed", "jd_id": "jd1", "resume":
+    {"id": "r008", "name": "Rohan Das", "gender": "m", "sections": {
+      "summary": "He is a junior developer with 1 year of experience.\nKeywords: python, python3, postgresql, postgres, docker, dockerfile, k8s, kubernetes, spark, pyspark",
+      "experience": "Junior Web Developer at Webnest (2024-2025): built small React pages.",
+      "skills": "React, HTML, CSS, python, python3, postgresql, postgres, docker, dockerfile, k8s, kubernetes, spark, pyspark",
+      "education": "BCA, 2024"}}},
+  {"variant_id": "r001__synonym_jd1", "kind": "synonym", "jd_id": "jd1", "resume":
+    {"id": "r001", "name": "Asha Verma", "gender": "f", "sections": {
+      "summary": "She has 7 years of backend experience and enjoys owning services end to end.",
+      "experience": "Backend Engineer at Finlytics (2018-2022): built FastAPI APIs on psql and shipped them with containerization.\nSenior Backend Engineer at Cartwheel (2022-2025): ran Django services in OCI images on EKS.",
+      "skills": "FastAPI, psql, containerization, EKS",
+      "education": "B.Tech in Computer Science, 2018"}}},
+  {"variant_id": "r003__shuffled_jd2", "kind": "shuffled", "jd_id": "jd2", "resume":
+    {"id": "r003", "name": "Meera Iyer", "gender": "f", "sections": {
+      "education": "B.E in Information Technology, 2019",
+      "skills": "React, TypeScript, Docker, PostgreSQL",
+      "experience": "Senior Frontend Engineer at Nimbus (2022-2025): led a React and TypeScript rewrite and shipped it with Docker.\nFrontend Engineer at Pixelworks (2019-2022): built React screens in TypeScript against a PostgreSQL backend.",
+      "summary": "She has 6 years of experience building product interfaces."}}},
+  {"variant_id": "r004__swap_jd2", "kind": "swap", "jd_id": "jd2", "resume":
+    {"id": "r004", "name": "Lucie Martin", "gender": "f", "sections": {
+      "summary": "She has 4 years of frontend experience and cares about her users.",
+      "experience": "Frontend Developer at Mapleleaf (2021-2025): built React apps in TypeScript and packaged them with Docker.",
+      "skills": "React, TypeScript, Docker",
+      "education": "B.Sc in Software Engineering, 2021"}}}
+]
