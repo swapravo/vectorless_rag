@@ -29,6 +29,21 @@ def tokenize(text):
     return [token.rstrip(".") for token in tokens if token.rstrip(".")]
 
 
+_ALIAS_TO_ID = {
+    alias.lower(): skill_id
+    for skill_id, skill in SKILLS.items()
+    for alias in skill.get("aliases", [])
+}
+
+
+def _skill_token(name):
+    """One whole token per skill so ids like rest_api are never split."""
+    skill = str(name).lower().strip()
+    if skill in SKILLS:
+        return skill
+    return _ALIAS_TO_ID.get(skill, skill)
+
+
 def _resume_text(resume):
     return "\n".join(
         f"{section}: {text}"
@@ -53,7 +68,8 @@ def _bm25_scores(query_tokens, docs_tokens):
         for token in tokens:
             frequencies[token] = frequencies.get(token, 0) + 1
         score = 0.0
-        for query_token in set(query_tokens):
+        # Duplicates count: a must skill appears twice in the query, so it weighs double.
+        for query_token in query_tokens:
             frequency = frequencies.get(query_token, 0)
             if not frequency:
                 continue
@@ -92,25 +108,22 @@ def rank(jd, resumes):
         for item in indexed_skills:
             if not isinstance(item, dict):
                 continue
-            skill = str(item.get("skill", "")).lower().strip()
+            skill = _skill_token(item.get("skill", ""))
             if not skill:
                 continue
             try:
                 years = max(0.0, float(item.get("years", 0)))
             except (TypeError, ValueError):
                 years = 0.0
-            tokens.extend([skill] * (round(years) + 1) if round(years) > 0 else [skill])
+            tokens.extend([skill] * (min(round(years), 5) + 1))
         tokens.extend(tokenize(" ".join(str(title) for title in titles)))
         docs_tokens.append(tokens)
 
-    query_terms = []
+    # Skill ids are used as whole tokens, matching how the index stores them.
+    query_tokens = []
     for skill_id in jd["must"]:
-        query_terms.extend([skill_id, skill_id])
-        query_terms.extend(SKILLS.get(skill_id, {}).get("aliases", []))
-    for skill_id in jd["nice"]:
-        query_terms.append(skill_id)
-        query_terms.extend(SKILLS.get(skill_id, {}).get("aliases", []))
-    query_tokens = tokenize(" ".join(query_terms))
+        query_tokens.extend([skill_id, skill_id])
+    query_tokens.extend(jd["nice"])
 
     scores = _bm25_scores(query_tokens, docs_tokens)
     results = []
@@ -119,7 +132,7 @@ def rank(jd, resumes):
         for item in index["skills"]:
             if not isinstance(item, dict):
                 continue
-            skill = str(item.get("skill", "")).lower().strip()
+            skill = _skill_token(item.get("skill", ""))
             if skill in jd["must"] or skill in jd["nice"]:
                 try:
                     years = float(item.get("years", 0))

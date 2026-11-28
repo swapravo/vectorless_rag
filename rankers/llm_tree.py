@@ -114,7 +114,9 @@ def rank(jd, resumes):
         prompt = (
             "Score each requirement against the resume requirement tree. "
             "Use 0=no evidence, 1=weak evidence, 2=partial evidence, "
-            "3=strong complete evidence. Cite the exact line id or null if none.\n"
+            "3=strong complete evidence. Return one entry per requirement. "
+            "Set req to the requirement id only (for example R1). "
+            "Set evidence to the line id only (for example S2.1), or null if none.\n"
             f"Requirements:\n{requirement_text}\n\nResume tree:\n{tree}"
         )
         response = llm.chat_json(prompt, QUERY_SCHEMA, tag="query")
@@ -124,14 +126,21 @@ def rank(jd, resumes):
         for item in response.get("scores", []) if isinstance(response, dict) else []:
             if not isinstance(item, dict):
                 continue
-            req = str(item.get("req", ""))
+            # The model often echoes text, e.g. "R1: python (minimum 4 years)"
+            # or "S2.1: built ... (S2.1)", so pull out the ids.
+            req_match = re.match(r"\s*(R\d+)\b", str(item.get("req", "")))
+            if not req_match:
+                continue
+            req = req_match.group(1)
             try:
                 score = max(0, min(3, int(item.get("score", 0))))
             except (TypeError, ValueError):
                 score = 0
-            evidence = item.get("evidence")
-            if evidence not in line_ids:
-                evidence = None
+            evidence = None
+            for line_id in re.findall(r"\bS\d+(?:\.\d+)?\b", str(item.get("evidence") or "")):
+                if line_id in line_ids:
+                    evidence = line_id
+                    break
             score_by_req[req] = score
             evidence_by_req[req] = evidence
 
