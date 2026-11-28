@@ -1,0 +1,87 @@
+[
+ {
+  "id": "jd1",
+  "title": "Senior Backend Engineer",
+  "family": "backend",
+  "text": "We are hiring a senior engineer to design and run the services behind our payments product. You will write Python, model data in PostgreSQL, expose a clean REST API and ship with Docker. Exposure to Kafka and AWS helps.",
+  "must": [
+   "python",
+   "postgresql",
+   "docker",
+   "rest_api"
+  ],
+  "nice": [
+   "kafka",
+   "aws"
+  ],
+  "min_years": 4
+ },
+ {
+  "id": "jd2",
+  "title": "Data Engineer",
+  "family": "data",
+  "text": "Join the data platform team to build reliable batch pipelines. Daily work is Spark and Python jobs, heavy SQL, and orchestration in Airflow. Snowflake or Kafka experience is a bonus.",
+  "must": [
+   "spark",
+   "sql",
+   "airflow",
+   "python"
+  ],
+  "nice": [
+   "snowflake",
+   "kafka"
+  ],
+  "min_years": 3
+ },
+ {
+  "id": "jd3",
+  "title": "DevOps Engineer",
+  "family": "devops",
+  "text": "We need someone to own our cloud platform: Kubernetes clusters on AWS, provisioned with Terraform, with CI/CD for every service. Prometheus monitoring and Linux depth are welcome.",
+  "must": [
+   "kubernetes",
+   "terraform",
+   "aws",
+   "ci_cd"
+  ],
+  "nice": [
+   "prometheus",
+   "linux"
+  ],
+  "min_years": 5
+ },
+ {
+  "id": "jd4",
+  "title": "Frontend Engineer",
+  "family": "frontend",
+  "text": "Build the web app our customers use every day. You are fluent in React, TypeScript, JavaScript and CSS and care about performance. Redux and Webpack knowledge is a plus.",
+  "must": [
+   "react",
+   "typescript",
+   "javascript",
+   "css"
+  ],
+  "nice": [
+   "redux",
+   "webpack"
+  ],
+  "min_years": 3
+ },
+ {
+  "id": "jd5",
+  "title": "Machine Learning Engineer",
+  "family": "ml",
+  "text": "Ship language understanding models to production. You will use Python, PyTorch and scikit-learn on NLP problems. MLOps and Docker experience are nice to have.",
+  "must": [
+   "python",
+   "pytorch",
+   "nlp",
+   "scikit_learn"
+  ],
+  "nice": [
+   "mlops",
+   "docker"
+  ],
+  "min_years": 2
+ }
+]

@@ -1,0 +1,662 @@
+[
+ {
+  "id": "r001",
+  "name": "Fatima Martin",
+  "gender": "f",
+  "sections": {
+   "summary": "She has 5 years of experience in infrastructure work.",
+   "experience": "Platform Engineer at Mapleleaf (2021-2025): Delivered several team projects with pull request workflows, oci images.\nPlatform Engineer at Bluepeak (2025-2026): Owned day-to-day engineering work involving linux.",
+   "skills": "git, docker, bash scripting",
+   "education": "BCA, 2021"
+  }
+ },
+ {
+  "id": "r002",
+  "name": "Lakshmi Brown",
+  "gender": "f",
+  "sections": {
+   "summary": "She builds dependable systems and brings 5 years of experience in frontend development.",
+   "experience": "Frontend Engineer at Northwind (2021-2022): Owned day-to-day engineering work involving reactjs, javascript, webpack.\nFrontend Engineer at Brightloop (2022-2026): Built and maintained production systems using css3, redux, typescript.",
+   "skills": "react, es6, webpack, css3, redux, ts",
+   "education": "B.Tech in Computer Science, 2021"
+  }
+ },
+ {
+  "id": "r003",
+  "name": "Grace Das",
+  "gender": "f",
+  "sections": {
+   "summary": "She builds dependable systems and brings 4 years of experience in frontend development.",
+   "experience": "Frontend Engineer at Lumenly (2022-2024): Built and maintained production systems using reactjs, typescript, es6.\nFrontend Engineer at Mapleleaf (2024-2026): Owned day-to-day engineering work involving redux toolkit, css, webpack.",
+   "skills": "reactjs, typescript, javascript, redux, css, webpack",
+   "education": "M.Tech in Electronics, 2022"
+  }
+ },
+ {
+  "id": "r004",
+  "name": "Elena Nair",
+  "gender": "f",
+  "sections": {
+   "summary": "She builds dependable systems and brings 3 years of experience in machine learning.",
+   "experience": "AI Engineer at Finlytics (2023-2025): Delivered several team projects with pytorch, text classification.\nAI Engineer at Pixelworks (2025-2026): Delivered several team projects with python3, model registry.",
+   "skills": "lightning, named entity recognition, python, ml ops",
+   "education": "M.Sc in Computer Science, 2023"
+  }
+ },
+ {
+  "id": "r005",
+  "name": "Rohan Novak",
+  "gender": "m",
+  "sections": {
+   "summary": "He has 5 years of experience in machine learning.",
+   "experience": "Applied Scientist at Webnest (2021-2023): Delivered several team projects with scikit-learn, torch.\nApplied Scientist at Bluepeak (2023-2026): Built and maintained production systems using python.",
+   "skills": "sklearn, torch, python",
+   "education": "B.E in Information Technology, 2021"
+  }
+ },
+ {
+  "id": "r006",
+  "name": "Liam Brown",
+  "gender": "m",
+  "sections": {
+   "summary": "He builds dependable systems and brings 5 years of experience in backend development.",
+   "experience": "Software Engineer at Northwind (2021-2025): Built and maintained production systems using docker, python3.\nSoftware Engineer at Mapleleaf (2025-2026): Delivered several team projects with postgres, rest api.",
+   "skills": "dockerfile, python, postgresql, rest api",
+   "education": "M.Tech in Electronics, 2021"
+  }
+ },
+ {
+  "id": "r007",
+  "name": "Yuki Nair",
+  "gender": "f",
+  "sections": {
+   "summary": "She builds dependable systems and brings 6 years of experience in infrastructure work.",
+   "experience": "DevOps Engineer at Pixelworks (2020-2021): Delivered several team projects with unix, containerization.\nDevOps Engineer at Bluepeak (2021-2026): Owned day-to-day engineering work involving prometheus, gitflow.",
+   "skills": "ubuntu, oci images, promql, version control",
+   "education": "BCA, 2020"
+  }
+ },
+ {
+  "id": "r008",
+  "name": "Lucas Larsen",
+  "gender": "m",
+  "sections": {
+   "summary": "He has 6 years of experience in data engineering.",
+   "experience": "Data Engineer at Northwind (2020-2021): Built and maintained production systems using spark, python.\nData Engineer at Webnest (2021-2026): Built and maintained production systems using sql.",
+   "skills": "spark, python, structured query language",
+   "education": "M.Sc in Computer Science, 2020"
+  }
+ },
+ {
+  "id": "r009",
+  "name": "Neha Iyer",
+  "gender": "f",
+  "sections": {
+   "summary": "She has 6 years of experience in infrastructure work.",
+   "experience": "DevOps Engineer at Cloudharbor (2020-2023): Built and maintained production systems using pull request workflows, grafana alerting.\nDevOps Engineer at Quantora (2023-2026): Owned day-to-day engineering work involving docker, linux.",
+   "skills": "version control, grafana alerting, containerization, unix",
+   "education": "BCA, 2020"
+  }
+ },
+ {
+  "id": "r010",
+  "name": "Amara Menon",
+  "gender": "f",
+  "sections": {
+   "summary": "She builds dependable systems and brings 3 years of experience in data engineering.",
+   "experience": "Analytics Engineer at Cartwheel (2023-2024): Built and maintained production systems using hdfs, pandas.\nAnalytics Engineer at Streamline (2024-2026): Owned day-to-day engineering work involving dbt.",
+   "skills": "hdfs, pandas, data build tool",
+   "education": "M.Tech in Electronics, 2023"
+  }
+ },
+ {
+  "id": "r011",
+  "name": "Sofia Menon",
+  "gender": "f",
+  "sections": {
+   "summary": "With 9 years in backend development, she takes pride in her work.",
+   "experience": "Senior Backend Engineer at Bluepeak (2017-2022): Delivered several team projects with postgresql, dockerfile.\nSenior Backend Engineer at Lumenly (2022-2026): Built and maintained production systems using python3, rest api.",
+   "skills": "postgresql, docker, python, rest api",
+   "education": "B.Sc in Software Engineering, 2017"
+  }
+ },
+ {
+  "id": "r012",
+  "name": "Sara Larsen",
+  "gender": "f",
+  "sections": {
+   "summary": "She builds dependable systems and brings 5 years of experience in backend development.",
+   "experience": "Backend Engineer at Mapleleaf (2021-2024): Built and maintained production systems using dockerfile, python.\nBackend Engineer at Mapleleaf (2024-2026): Delivered several team projects with restful.",
+   "skills": "oci images, django, openapi",
+   "education": "M.Tech in Electronics, 2021"
+  }
+ },
+ {
+  "id": "r013",
+  "name": "Kavya Sato",
+  "gender": "f",
+  "sections": {
+   "summary": "She builds dependable systems and brings 6 years of experience in machine learning.",
+   "experience": "Applied Scientist at Lumenly (2020-2023): Delivered several team projects with python, torch.\nApplied Scientist at Northwind (2023-2026): Delivered several team projects with sklearn, nlp.",
+   "skills": "python3, pytorch, scikit-learn, natural language processing",
+   "education": "B.E in Information Technology, 2020"
+  }
+ },
+ {
+  "id": "r014",
+  "name": "Aditya Nair",
+  "gender": "m",
+  "sections": {
+   "summary": "He builds dependable systems and brings 8 years of experience in infrastructure work.",
+   "experience": "Site Reliability Engineer at Kitefin (2018-2019): Built and maintained production systems using promql, docker.\nSite Reliability Engineer at Orbital (2019-2026): Delivered several team projects with unix.",
+   "skills": "promql, dockerfile, linux",
+   "education": "M.Tech in Electronics, 2018"
+  }
+ },
+ {
+  "id": "r015",
+  "name": "Andre Okafor",
+  "gender": "m",
+  "sections": {
+   "summary": "With 5 years in frontend development, he takes pride in his work.",
+   "experience": "UI Developer at Orbital (2021-2023): Owned day-to-day engineering work involving reactjs, css.\nUI Developer at Orbital (2023-2026): Built and maintained production systems using javascript.",
+   "skills": "reactjs, css, es6",
+   "education": "M.Sc in Computer Science, 2021"
+  }
+ },
+ {
+  "id": "r016",
+  "name": "Karthik Das",
+  "gender": "m",
+  "sections": {
+   "summary": "With 4 years in data engineering, he takes pride in his work.",
+   "experience": "Analytics Engineer at Cartwheel (2022-2023): Built and maintained production systems using snowflake warehouse, hdfs.\nAnalytics Engineer at Lumenly (2023-2026): Owned day-to-day engineering work involving tableau, data build tool.",
+   "skills": "snowflake, hadoop, tableau, dbt",
+   "education": "BCA, 2022"
+  }
+ },
+ {
+  "id": "r017",
+  "name": "Divya Rossi",
+  "gender": "f",
+  "sections": {
+   "summary": "With under 1 year in machine learning, she takes pride in her work.",
+   "experience": "Junior Machine Learning Engineer at Quantora (2026-2026): Owned day-to-day engineering work involving sklearn, natural language processing, pytorch, python.",
+   "skills": "scikit-learn, nlp, pytorch, python3",
+   "education": "M.Sc in Computer Science, 2026"
+  }
+ },
+ {
+  "id": "r018",
+  "name": "Ananya Kim",
+  "gender": "f",
+  "sections": {
+   "summary": "She has 6 years of experience in data engineering.",
+   "experience": "Data Developer at Bluepeak (2020-2025): Owned day-to-day engineering work involving python, airflow, pyspark.\nData Developer at Orbital (2025-2026): Delivered several team projects with snowflake warehouse, kafka, structured query language.",
+   "skills": "python3, apache airflow, pyspark, snowflake, kafka, structured query language",
+   "education": "BCA, 2020"
+  }
+ },
+ {
+  "id": "r019",
+  "name": "Chidi Mehta",
+  "gender": "m",
+  "sections": {
+   "summary": "With 8 years in backend development, he takes pride in his work.",
+   "experience": "API Developer at Nimbus (2018-2020): Built and maintained production systems using graphql, kafka.\nAPI Developer at Northwind (2020-2026): Built and maintained production systems using redis.",
+   "skills": "graphql, kafka, redis",
+   "education": "BCA, 2018"
+  }
+ },
+ {
+  "id": "r020",
+  "name": "Meera Mehta",
+  "gender": "f",
+  "sections": {
+   "summary": "She has 4 years of experience in machine learning.",
+   "experience": "AI Engineer at Pixelworks (2022-2025): Owned day-to-day engineering work involving statistics, tensorboard.\nAI Engineer at Pixelworks (2025-2026): Owned day-to-day engineering work involving opencv.",
+   "skills": "a/b testing, tensorflow, object detection",
+   "education": "B.Sc in Software Engineering, 2022"
+  }
+ },
+ {
+  "id": "r021",
+  "name": "Mateo Mehta",
+  "gender": "m",
+  "sections": {
+   "summary": "He builds dependable systems and brings 8 years of experience in frontend development.",
+   "experience": "UI Developer at Cartwheel (2018-2022): Owned day-to-day engineering work involving css3, react.\nUI Developer at Orbital (2022-2026): Delivered several team projects with javascript, typescript.",
+   "skills": "css, react, es6, typescript",
+   "education": "B.Sc in Software Engineering, 2018"
+  }
+ },
+ {
+  "id": "r022",
+  "name": "Priya Okafor",
+  "gender": "f",
+  "sections": {
+   "summary": "She builds dependable systems and brings 3 years of experience in frontend development.",
+   "experience": "Frontend Engineer at Orbital (2023-2024): Delivered several team projects with css, ts.\nFrontend Engineer at Orbital (2024-2026): Delivered several team projects with redux, reactjs.",
+   "skills": "css, ts, redux toolkit, reactjs",
+   "education": "BCA, 2023"
+  }
+ },
+ {
+  "id": "r023",
+  "name": "Hana Khan",
+  "gender": "f",
+  "sections": {
+   "summary": "With 8 years in infrastructure work, she takes pride in her work.",
+   "experience": "DevOps Engineer at Brightloop (2018-2024): Delivered several team projects with ec2, terraform, linux.\nDevOps Engineer at Streamline (2024-2026): Delivered several team projects with eks, promql, ci/cd.",
+   "skills": "s3 buckets, terraform, ubuntu, container orchestration, promql, jenkins pipelines",
+   "education": "B.E in Information Technology, 2018"
+  }
+ },
+ {
+  "id": "r024",
+  "name": "Isha Novak",
+  "gender": "f",
+  "sections": {
+   "summary": "She has 8 years of experience in frontend development.",
+   "experience": "Web Developer at Quantora (2018-2020): Owned day-to-day engineering work involving vue.js, redux toolkit.\nWeb Developer at Quantora (2020-2026): Delivered several team projects with webpack.",
+   "skills": "vue, redux, webpack",
+   "education": "BCA, 2018"
+  }
+ },
+ {
+  "id": "r025",
+  "name": "Chloe Silva",
+  "gender": "f",
+  "sections": {
+   "summary": "She builds dependable systems and brings 3 years of experience in machine learning.",
+   "experience": "Machine Learning Engineer at Cloudharbor (2023-2024): Delivered several team projects with statistics, mlops.\nMachine Learning Engineer at Brightloop (2024-2026): Delivered several team projects with opencv, tensorflow.",
+   "skills": "statistical modeling, mlops, opencv, tensorflow",
+   "education": "B.Tech in Computer Science, 2023"
+  }
+ },
+ {
+  "id": "r026",
+  "name": "Lucia Silva",
+  "gender": "f",
+  "sections": {
+   "summary": "She builds dependable systems and brings 7 years of experience in backend development.",
+   "experience": "Senior Backend Engineer at Lumenly (2019-2020): Owned day-to-day engineering work involving dockerfile, rest api.\nSenior Backend Engineer at Cloudharbor (2020-2026): Built and maintained production systems using postgresql, python.",
+   "skills": "dockerfile, restful, postgresql, python",
+   "education": "B.E in Information Technology, 2019"
+  }
+ },
+ {
+  "id": "r027",
+  "name": "Emma Sato",
+  "gender": "f",
+  "sections": {
+   "summary": "She has 5 years of experience in machine learning.",
+   "experience": "Applied Scientist at Webnest (2021-2023): Owned day-to-day engineering work involving nlp, mlops, scikit-learn.\nApplied Scientist at Orbital (2023-2026): Delivered several team projects with python, pytorch.",
+   "skills": "nlp, mlops, scikit-learn, python, pytorch",
+   "education": "M.Sc in Computer Science, 2021"
+  }
+ },
+ {
+  "id": "r028",
+  "name": "Rahul Larsen",
+  "gender": "m",
+  "sections": {
+   "summary": "He has 10 years of experience in infrastructure work.",
+   "experience": "DevOps Engineer at Kitefin (2016-2023): Built and maintained production systems using aws, cicd.\nDevOps Engineer at Lumenly (2023-2026): Owned day-to-day engineering work involving hcl, kubernetes.",
+   "skills": "aws, cicd, hcl, k8s",
+   "education": "B.Sc in Software Engineering, 2016"
+  }
+ },
+ {
+  "id": "r029",
+  "name": "Noah Kim",
+  "gender": "m",
+  "sections": {
+   "summary": "He has 2 years of experience in infrastructure work.",
+   "experience": "Site Reliability Engineer at Bluepeak (2024-2025): Delivered several team projects with k8s, terraform.\nSite Reliability Engineer at Kitefin (2025-2026): Owned day-to-day engineering work involving cicd.",
+   "skills": "k8s, terraform, ci/cd",
+   "education": "B.Tech in Computer Science, 2024"
+  }
+ },
+ {
+  "id": "r030",
+  "name": "Asha Sato",
+  "gender": "f",
+  "sections": {
+   "summary": "She builds dependable systems and brings 6 years of experience in infrastructure work.",
+   "experience": "DevOps Engineer at Orbital (2020-2021): Delivered several team projects with cicd, ubuntu, infrastructure as code.\nDevOps Engineer at Northwind (2021-2026): Delivered several team projects with kubernetes, aws.",
+   "skills": "jenkins pipelines, ubuntu, terraform, container orchestration, amazon web services",
+   "education": "M.Sc in Computer Science, 2020"
+  }
+ },
+ {
+  "id": "r031",
+  "name": "Kenji Larsen",
+  "gender": "m",
+  "sections": {
+   "summary": "He builds dependable systems and brings 5 years of experience in data engineering.",
+   "experience": "Data Engineer at Webnest (2021-2022): Delivered several team projects with snowflake, tableau.\nData Engineer at Brightloop (2022-2026): Built and maintained production systems using dbt, hadoop.",
+   "skills": "snowflake warehouse, tableau, data build tool, hdfs",
+   "education": "M.Tech in Electronics, 2021"
+  }
+ },
+ {
+  "id": "r032",
+  "name": "Daniel Mehta",
+  "gender": "m",
+  "sections": {
+   "summary": "He has 6 years of experience in backend development.",
+   "experience": "API Developer at Cartwheel (2020-2022): Owned day-to-day engineering work involving postgresql, http endpoints.\nAPI Developer at Kitefin (2022-2026): Built and maintained production systems using s3 buckets, dockerfile.",
+   "skills": "postgresql, http endpoints, s3 buckets, docker",
+   "education": "M.Tech in Electronics, 2020"
+  }
+ },
+ {
+  "id": "r033",
+  "name": "Samuel Iyer",
+  "gender": "m",
+  "sections": {
+   "summary": "He builds dependable systems and brings 5 years of experience in data engineering.",
+   "experience": "Analytics Engineer at Webnest (2021-2025): Built and maintained production systems using stored procedures, pyspark, snowflake.\nAnalytics Engineer at Orbital (2025-2026): Owned day-to-day engineering work involving python3, airflow, event streaming.",
+   "skills": "structured query language, spark, snowpark, fastapi, dag scheduling, event streaming",
+   "education": "B.Sc in Software Engineering, 2021"
+  }
+ },
+ {
+  "id": "r034",
+  "name": "Fatima Mehta",
+  "gender": "f",
+  "sections": {
+   "summary": "She builds dependable systems and brings 7 years of experience in infrastructure work.",
+   "experience": "Site Reliability Engineer at Webnest (2019-2022): Owned day-to-day engineering work involving kubernetes, amazon web services.\nSite Reliability Engineer at Orbital (2022-2026): Owned day-to-day engineering work involving ci/cd.",
+   "skills": "kubernetes, amazon web services, ci/cd",
+   "education": "M.Sc in Computer Science, 2019"
+  }
+ },
+ {
+  "id": "r035",
+  "name": "Imran Das",
+  "gender": "m",
+  "sections": {
+   "summary": "He has 7 years of experience in infrastructure work.",
+   "experience": "Platform Engineer at Pixelworks (2019-2025): Owned day-to-day engineering work involving linux, ci/cd.\nPlatform Engineer at Finlytics (2025-2026): Delivered several team projects with hcl, aws.",
+   "skills": "linux, cicd, hcl, amazon web services",
+   "education": "B.Tech in Computer Science, 2019"
+  }
+ },
+ {
+  "id": "r036",
+  "name": "Arjun Reddy",
+  "gender": "m",
+  "sections": {
+   "summary": "He builds dependable systems and brings 3 years of experience in frontend development.",
+   "experience": "Web Developer at Streamline (2023-2025): Built and maintained production systems using vue, webpack.\nWeb Developer at Mapleleaf (2025-2026): Owned day-to-day engineering work involving html5.",
+   "skills": "vue.js, webpack, html",
+   "education": "M.Tech in Electronics, 2023"
+  }
+ },
+ {
+  "id": "r037",
+  "name": "Lakshmi Reddy",
+  "gender": "f",
+  "sections": {
+   "summary": "She builds dependable systems and brings 7 years of experience in machine learning.",
+   "experience": "Machine Learning Engineer at Cloudharbor (2019-2022): Delivered several team projects with retrieval augmented generation, model registry.\nMachine Learning Engineer at Finlytics (2022-2026): Owned day-to-day engineering work involving opencv.",
+   "skills": "retrieval augmented generation, mlops, opencv",
+   "education": "B.E in Information Technology, 2019"
+  }
+ },
+ {
+  "id": "r038",
+  "name": "Sanjay Martin",
+  "gender": "m",
+  "sections": {
+   "summary": "He builds dependable systems and brings 5 years of experience in frontend development.",
+   "experience": "UI Developer at Mapleleaf (2021-2022): Delivered several team projects with rtk query, nuxt.\nUI Developer at Nimbus (2022-2026): Owned day-to-day engineering work involving html5, webpack.",
+   "skills": "redux toolkit, nuxt, web accessibility, webpack",
+   "education": "B.Sc in Software Engineering, 2021"
+  }
+ },
+ {
+  "id": "r039",
+  "name": "Viktor Nair",
+  "gender": "m",
+  "sections": {
+   "summary": "He has 6 years of experience in backend development.",
+   "experience": "Backend Engineer at Nimbus (2020-2022): Owned day-to-day engineering work involving postgresql, kafka.\nBackend Engineer at Orbital (2022-2026): Owned day-to-day engineering work involving python, docker.",
+   "skills": "postgresql, kafka, python, dockerfile",
+   "education": "BCA, 2020"
+  }
+ },
+ {
+  "id": "r040",
+  "name": "Vikram Sharma",
+  "gender": "m",
+  "sections": {
+   "summary": "He has under 1 year of experience in data engineering.",
+   "experience": "Junior Data Engineer at Pixelworks (2026-2026): Built and maintained production systems using python3, pyspark, structured query language, apache airflow.",
+   "skills": "python, spark, sql, airflow",
+   "education": "B.Tech in Computer Science, 2026"
+  }
+ },
+ {
+  "id": "r041",
+  "name": "Omar Okafor",
+  "gender": "m",
+  "sections": {
+   "summary": "He builds dependable systems and brings 7 years of experience in machine learning.",
+   "experience": "Applied Scientist at Streamline (2019-2024): Delivered several team projects with keras, large language models.\nApplied Scientist at Pixelworks (2024-2026): Owned day-to-day engineering work involving opencv, statistics.",
+   "skills": "tensorflow, large language models, opencv, statistical modeling",
+   "education": "B.Tech in Computer Science, 2019"
+  }
+ },
+ {
+  "id": "r042",
+  "name": "Nikhil Sharma",
+  "gender": "m",
+  "sections": {
+   "summary": "With 4 years in backend development, he takes pride in his work.",
+   "experience": "Backend Engineer at Pixelworks (2022-2024): Delivered several team projects with redis, kafka.\nBackend Engineer at Nimbus (2024-2026): Built and maintained production systems using graphql.",
+   "skills": "redis, kafka, gql",
+   "education": "M.Tech in Electronics, 2022"
+  }
+ },
+ {
+  "id": "r043",
+  "name": "Rohan Rossi",
+  "gender": "m",
+  "sections": {
+   "summary": "He has 7 years of experience in machine learning.",
+   "experience": "AI Engineer at Bluepeak (2019-2022): Built and maintained production systems using oci images, django, nlp.\nAI Engineer at Lumenly (2022-2026): Owned day-to-day engineering work involving torchvision, gradient boosting.",
+   "skills": "docker, django, nlp, torch, sklearn",
+   "education": "BCA, 2019"
+  }
+ },
+ {
+  "id": "r044",
+  "name": "Liam Nair",
+  "gender": "m",
+  "sections": {
+   "summary": "He builds dependable systems and brings 6 years of experience in frontend development.",
+   "experience": "Frontend Engineer at Bluepeak (2020-2023): Built and maintained production systems using redux, vue.js.\nFrontend Engineer at Webnest (2023-2026): Built and maintained production systems using html5, webpack.",
+   "skills": "redux, vue.js, html, webpack",
+   "education": "M.Sc in Computer Science, 2020"
+  }
+ },
+ {
+  "id": "r045",
+  "name": "Grace Sharma",
+  "gender": "f",
+  "sections": {
+   "summary": "She has 4 years of experience in data engineering.",
+   "experience": "Data Developer at Bluepeak (2022-2025): Delivered several team projects with fastapi, snowpark, structured query language.\nData Developer at Brightloop (2025-2026): Owned day-to-day engineering work involving pyspark, airflow.",
+   "skills": "fastapi, snowflake, window functions, structured streaming, apache airflow",
+   "education": "B.Sc in Software Engineering, 2022"
+  }
+ },
+ {
+  "id": "r046",
+  "name": "Lucas Verma",
+  "gender": "m",
+  "sections": {
+   "summary": "With 8 years in infrastructure work, he takes pride in his work.",
+   "experience": "DevOps Engineer at Brightloop (2018-2022): Owned day-to-day engineering work involving cicd, terraform.\nDevOps Engineer at Streamline (2022-2026): Delivered several team projects with k8s, amazon web services.",
+   "skills": "ci/cd, terraform, k8s, amazon web services",
+   "education": "B.Tech in Computer Science, 2018"
+  }
+ },
+ {
+  "id": "r047",
+  "name": "Elena Kim",
+  "gender": "f",
+  "sections": {
+   "summary": "With 4 years in data engineering, she takes pride in her work.",
+   "experience": "Data Developer at Orbital (2022-2024): Built and maintained production systems using django, sql.\nData Developer at Webnest (2024-2026): Built and maintained production systems using cloud composer.",
+   "skills": "python, window functions, airflow",
+   "education": "B.Tech in Computer Science, 2022"
+  }
+ },
+ {
+  "id": "r048",
+  "name": "Yuki Silva",
+  "gender": "f",
+  "sections": {
+   "summary": "With 4 years in machine learning, she takes pride in her work.",
+   "experience": "Applied Scientist at Cloudharbor (2022-2024): Delivered several team projects with python3, scikit-learn.\nApplied Scientist at Cloudharbor (2024-2026): Owned day-to-day engineering work involving natural language processing.",
+   "skills": "python3, scikit-learn, natural language processing",
+   "education": "B.Sc in Software Engineering, 2022"
+  }
+ },
+ {
+  "id": "r049",
+  "name": "Aditya Mehta",
+  "gender": "m",
+  "sections": {
+   "summary": "He has under 1 year of experience in infrastructure work.",
+   "experience": "Junior DevOps Engineer at Brightloop (2026-2026): Delivered several team projects with kubernetes, ci/cd, amazon web services, hcl.",
+   "skills": "kubernetes, cicd, amazon web services, hcl",
+   "education": "BCA, 2026"
+  }
+ },
+ {
+  "id": "r050",
+  "name": "Andre Brown",
+  "gender": "m",
+  "sections": {
+   "summary": "He has 4 years of experience in data engineering.",
+   "experience": "Data Engineer at Finlytics (2022-2024): Owned day-to-day engineering work involving sql, spark, snowflake warehouse.\nData Engineer at Cartwheel (2024-2026): Built and maintained production systems using apache kafka, apache airflow, python.",
+   "skills": "structured query language, spark, snowflake warehouse, apache kafka, apache airflow, python",
+   "education": "B.Sc in Software Engineering, 2022"
+  }
+ },
+ {
+  "id": "r051",
+  "name": "Neha Sato",
+  "gender": "f",
+  "sections": {
+   "summary": "She has 3 years of experience in frontend development.",
+   "experience": "Frontend Engineer at Northwind (2023-2025): Delivered several team projects with typescript, javascript.\nFrontend Engineer at Orbital (2025-2026): Built and maintained production systems using css.",
+   "skills": "typescript, es6, css",
+   "education": "B.E in Information Technology, 2023"
+  }
+ },
+ {
+  "id": "r052",
+  "name": "Amara Iyer",
+  "gender": "f",
+  "sections": {
+   "summary": "With 8 years in backend development, she takes pride in her work.",
+   "experience": "API Developer at Streamline (2018-2025): Owned day-to-day engineering work involving apache kafka, graphql.\nAPI Developer at Nimbus (2025-2026): Owned day-to-day engineering work involving redis, gin framework.",
+   "skills": "confluent, hasura, in-memory caching, go lang",
+   "education": "M.Sc in Computer Science, 2018"
+  }
+ },
+ {
+  "id": "r053",
+  "name": "Karthik Okafor",
+  "gender": "m",
+  "sections": {
+   "summary": "With 2 years in machine learning, he takes pride in his work.",
+   "experience": "Machine Learning Engineer at Webnest (2024-2025): Owned day-to-day engineering work involving docker, scikit-learn, torch.\nMachine Learning Engineer at Nimbus (2025-2026): Owned day-to-day engineering work involving nlp, python3.",
+   "skills": "dockerfile, sklearn, pytorch, nlp, python",
+   "education": "B.Sc in Software Engineering, 2024"
+  }
+ },
+ {
+  "id": "r054",
+  "name": "Chidi Sato",
+  "gender": "m",
+  "sections": {
+   "summary": "He has 4 years of experience in frontend development.",
+   "experience": "UI Developer at Quantora (2022-2024): Delivered several team projects with javascript, typescript.\nUI Developer at Northwind (2024-2026): Built and maintained production systems using react, css.",
+   "skills": "es6, ts, react, css3",
+   "education": "M.Tech in Electronics, 2022"
+  }
+ },
+ {
+  "id": "r055",
+  "name": "Mateo Sato",
+  "gender": "m",
+  "sections": {
+   "summary": "With 5 years in backend development, he takes pride in his work.",
+   "experience": "Senior Backend Engineer at Nimbus (2021-2025): Built and maintained production systems using redis, go lang.\nSenior Backend Engineer at Brightloop (2025-2026): Built and maintained production systems using gql, java.",
+   "skills": "redis, go lang, gql, java",
+   "education": "M.Tech in Electronics, 2021"
+  }
+ },
+ {
+  "id": "r056",
+  "name": "Sofia Silva",
+  "gender": "f",
+  "sections": {
+   "summary": "She builds dependable systems and brings 5 years of experience in data engineering.",
+   "experience": "Data Engineer at Orbital (2021-2023): Owned day-to-day engineering work involving cloud composer, databricks.\nData Engineer at Webnest (2023-2026): Delivered several team projects with python.",
+   "skills": "airflow, spark, django",
+   "education": "BCA, 2021"
+  }
+ },
+ {
+  "id": "r057",
+  "name": "Sara Nair",
+  "gender": "f",
+  "sections": {
+   "summary": "She has under 1 year of experience in backend development.",
+   "experience": "Junior Backend Engineer at Orbital (2026-2026): Built and maintained production systems using postgres, dockerfile, rest api, python3.",
+   "skills": "postgresql, dockerfile, rest api, python3",
+   "education": "M.Tech in Electronics, 2026"
+  }
+ },
+ {
+  "id": "r058",
+  "name": "Rahul Okafor",
+  "gender": "m",
+  "sections": {
+   "summary": "He has under 1 year of experience in frontend development.",
+   "experience": "Junior Frontend Engineer at Cartwheel (2026-2026): Delivered several team projects with css3, javascript, ts, reactjs.",
+   "skills": "css3, javascript, ts, reactjs",
+   "education": "M.Tech in Electronics, 2026"
+  }
+ },
+ {
+  "id": "r059",
+  "name": "Kavya Martin",
+  "gender": "f",
+  "sections": {
+   "summary": "She has 4 years of experience in backend development.",
+   "experience": "Senior Backend Engineer at Pixelworks (2022-2023): Built and maintained production systems using postgresql, python, rest api.\nSenior Backend Engineer at Cloudharbor (2023-2026): Built and maintained production systems using apache kafka, docker, amazon web services.",
+   "skills": "postgresql, python, rest api, apache kafka, docker, amazon web services",
+   "education": "B.Tech in Computer Science, 2022"
+  }
+ },
+ {
+  "id": "r060",
+  "name": "Noah Larsen",
+  "gender": "m",
+  "sections": {
+   "summary": "He builds dependable systems and brings 1 year of experience in data engineering.",
+   "experience": "Analytics Engineer at Orbital (2025-2026): Delivered several team projects with dbt, dataframe wrangling, snowflake.",
+   "skills": "analytics engineering models, pandas, snowpark",
+   "education": "B.Tech in Computer Science, 2025"
+  }
+ }
+]
